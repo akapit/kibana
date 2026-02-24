@@ -3,8 +3,13 @@
 
 
 "@kbn/dev-utils@link:../kbn-dev-utils":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
+  dependencies:
+    chalk "^2.3.0"
+    execa "^0.10.0"
+    moment "^2.20.1"
+    rxjs "^6.2.1"
+    tree-kill "^1.2.0"
 
 agentkeepalive@^3.4.1:
   version "3.4.1"
@@ -257,8 +262,8 @@ safe-buffer@~5.1.0, safe-buffer@~5.1.1:
   resolved "https://registry.yarnpkg.com/safe-buffer/-/safe-buffer-5.1.1.tgz#893312af69b2123def71f57889001671eeb2c853"
 
 semver@^5.5.0:
-  version "5.5.0"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-5.5.0.tgz#dc4bbc7a6ca9d916dee5d43516f0092b58f7b8ab"
+  version "5.7.2"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-5.7.2.tgz#48d55db737c3287cd4835e17fa13feace1c41ef8"
 
 shebang-command@^1.2.0:
   version "1.2.0"
